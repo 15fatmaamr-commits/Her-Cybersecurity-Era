@@ -96,6 +96,10 @@ These are stretch targets for the first half of the year, not accomplishments I 
 - [ ] Practice explaining a project clearly.
 - [ ] Review certification readiness.
 
+## Weekly technical write-ups · Packets to Protection 🔐
+
+My signature learning-in-public series documents one real technical concept or authorized lab observation every week. Each entry explains the idea, evidence, security significance and next step. [Explore the write-up journal and template](write-ups/README.md).
+
 ## Repository structure
 
 ```text
@@ -104,6 +108,7 @@ Her-Cybersecurity-Era/
 ├── labs/README.md         # Lab log and reporting template
 ├── projects/README.md     # Planned projects and case study template
 ├── notes/README.md        # Technical learning journal
+├── write-ups/README.md    # Weekly Packets to Protection series
 └── certifications/README.md # Credential tracker
 ```
 
