@@ -1,0 +1,14 @@
+# Local secrets and personal data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pcap
+*.pcapng
+*.sqlite
+*.db
+__pycache__/
+.DS_Store
+private/
+raw-captures/
